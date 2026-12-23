@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fairfaxshine-leather.onrender.com/sitemap.xml
